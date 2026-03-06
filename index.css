@@ -1,0 +1,22 @@
+/*body {
+    background-color: brown;
+
+}*/
+.parent {
+  border: 1px solid red;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  justify-content: space-between;
+  justify-content: space-around;
+  justify-content: space-evenly;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+}
+
+.child {
+  background-color: aqua;
+  height: 100px;
+  width: 100px;
+}

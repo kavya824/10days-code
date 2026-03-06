@@ -1,0 +1,35 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: lightblue;
+  align-items: center;
+}
+.logo img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.navlinks {
+  padding: 10px;
+}
+.navlinks a {
+  text-decoration: none;
+  margin: 3px;
+}
+.navlinks a:hover {
+  color: red;
+}
+.navlinks a:active {
+  color: brown;
+}
+.about {
+  display: flex;
+  justify-content: space-between;
+}
+.pprofile.img img {
+  width: 100px;
+  height: 100px;
+}
+.content {
+  width: 100%; /* Adjust the width as needed */
+}
